@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🦇 266 추디엘 (Chudiel) · 구미호 74번째</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --crimson: #c41e3a;
+    --teal: #00c9a7;
+    --gold: #ffb300;
+    --dark: #0a0a12;
+    --darker: #050508;
+    --card: rgba(20, 20, 35, 0.85);
+    --glow: 0 0 20px rgba(0, 201, 167, 0.4);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: var(--darker);
+    color: #e0e0e0;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  .hero {
+    position: relative;
+    height: 100vh;
+    min-height: 700px;
+    background: linear-gradient(135deg, #0a0a12 0%, #1a0a20 50%, #0a1220 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('imagine_images/6ae47cfb-749f-4621-ae55-099d7bb75bcd.jpg') center/cover no-repeat;
+    opacity: 0.45;
+    filter: brightness(0.7) contrast(1.1);
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 2rem;
+  }
+  .hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 900;
+    background: linear-gradient(90deg, var(--crimson), var(--gold), var(--teal));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 30px rgba(255, 179, 0, 0.3);
+    margin-bottom: 0.5rem;
+  }
+  .subtitle {
+    font-size: 1.3rem;
+    color: var(--teal);
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(196, 30, 58, 0.2);
+    border: 1px solid var(--crimson);
+    padding: 0.4rem 1.2rem;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    color: var(--gold);
+    margin: 0.5rem;
+  }
+  section {
+    padding: 5rem 8%;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.2rem;
+    color: var(--teal);
+    margin-bottom: 2rem;
+    text-align: center;
+    position: relative;
+  }
+  h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--crimson), var(--gold));
+    margin: 0.8rem auto 0;
+  }
+  .profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .stat-card {
+    background: var(--card);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 201, 167, 0.2);
+    border-radius: 16px;
+    padding: 1.5rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--glow);
+  }
+  .stat-card h3 {
+    color: var(--gold);
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+  .abilities {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+  }
+  .ability {
+    background: linear-gradient(145deg, rgba(30,10,20,0.9), rgba(10,20,30,0.9));
+    border-radius: 20px;
+    padding: 2rem;
+    border-left: 4px solid var(--crimson);
+  }
+  .ability h3 { color: var(--teal); margin-bottom: 0.8rem; }
+  .story {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255,179,0,0.15);
+  }
+  .story h3 { color: var(--gold); margin-bottom: 1rem; }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  .gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 16px;
+    transition: transform 0.4s;
+    cursor: pointer;
+  }
+  .gallery img:hover { transform: scale(1.05); }
+  footer {
+    text-align: center;
+    padding: 3rem;
+    color: #666;
+    border-top: 1px solid #222;
+    margin-top: 4rem;
+  }
+  .tails { color: var(--gold); font-weight: bold; }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="hero-content">
+      <div class="badge">박쥐 특수편대 · Night-Bat Special Squadron</div>
+      <h1>추디엘<br>CHUDIEL</h1>
+      <p class="subtitle">266 · 구미호 74번째 · 666꼬리</p>
+      <div class="badge">160cm 전선 · 질주와 호흡의 악동 에이스</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>캐릭터 프로필</h2>
+    <div class="profile-grid">
+      <div class="stat-card">
+        <h3>기본 정보</h3>
+        <p><strong>이름</strong> 추디엘 (Chudiel)<br>
+        <strong>성별 / 나이</strong> 남성 / 25세 (동안 · 외모 12세)<br>
+        <strong>종족</strong> 흑은강철전술룡족 × 구미호 9꼬리</p>
+      </div>
+      <div class="stat-card">
+        <h3>신체 스펙</h3>
+        <p>160cm / 52kg<br>
+        체지방률 9% · BMI 20.3<br>
+        박쥐 날개폭 7.4m<br>
+        꼬리 <span class="tails">9개</span></p>
+      </div>
+      <div class="stat-card">
+        <h3>삼안 (Tri-Eye)</h3>
+        <p>우안: 파이어리 크림슨 루비<br>
+        좌안: 비비드 에메랄드 틸<br>
+        제3안: 블레이징 골든 앰버</p>
+      </div>
+      <div class="stat-card">
+        <h3>특징 & 아웃핏</h3>
+        <p>상탈 · 밀착 전술 수영복 하의<br>
+        체크 무늬 트리밍 후드 망토<br>
+        황동 고글 · 청록빛 호흡 총검도<br>
+        발가락 은반지 · 스포츠 테이핑</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>능력 및 전투</h2>
+    <div class="abilities">
+      <div class="ability">
+        <h3>질주의 호흡 · 일식 스퍼트</h3>
+        <p>출발 총성이 울리는 순간 폐활량을 극한으로 끌어올려 트랙 위를 섬광처럼 박차고 나간다.</p>
+      </div>
+      <div class="ability">
+        <h3>등나무 검풍 총검술</h3>
+        <p>허리춤의 청록빛 검풍이 감기는 총검도로 질주의 관성을 그대로 참격으로 바꾼다.</p>
+      </div>
+      <div class="ability">
+        <h3>트라이-아이 결승선</h3>
+        <p>루비·에메랄드·골드 삼안으로 장애물과 적의 빈틈을 0.01초 단위로 포착한다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>📖 등나무 트랙의 악동</h2>
+    <div class="story">
+      <h3>상 — 출발선에 엎드린 붉고 푸른 불꽃</h3>
+      <p>노을빛 등나무 꽃잎이 떨어지는 특수편대 야외 트랙. 추디엘이 손목에 스포츠 테이핑을 감고 스타팅 블록에 자세를 낮추자, 체크 무늬 트리밍이 들어간 후드 망토와 아홉 개의 홍련·청록·황금 꼬리가 바람을 가르며 부풀어 올랐다. 구미호 소대 74번째, 누적 666꼬리를 장식하는 가장 당돌한 신입의 첫 기록 측정일이었다.</p>
+    </div>
+    <div class="story">
+      <h3>중 — "따라올 수 있으면 따라와 보라고!"</h3>
+      <p>총성이 울리자마자 추디엘의 폐가 깊은 숨을 들이켰다. [질주의 호흡 · 일식 스퍼트]! 트랙 위에 하얀 바람 고리와 보라빛 등나무 꽃잎이 소용돌이쳤고, 7.4m 박쥐 날개가 지면을 스치듯 가속을 밀어붙였다. 곡선 구간에서 급습한 모의 표적 드론 세 기가 앞을 가로막자, 추디엘은 웃음 띤 채 [등나무 검풍 총검술]을 한 번에 그어 청록빛 검풍으로 모조리 두 동강 내고 결승선 테이프를 끊어 버렸다.</p>
+    </div>
+    <div class="story">
+      <h3>하 — 1등보다 짜릿한 숨소리</h3>
+      <p>기록 전광판이 새 기록을 띄우며 요란하게 울리자, 트랙 가장자리에서 지켜보던 편대원들의 환호가 터졌다. 추디엘은 거친 숨을 몰아쉬며 혀를 살짝 내밀고 웃었다. "어때, 악동이라고 얕보지 말라니까!" 발가락 은반지에 노을빛이 길게 내려앉았다.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>갤러리</h2>
+    <div class="gallery">
+      <img src="imagine_images/6ae47cfb-749f-4621-ae55-099d7bb75bcd.jpg" alt="질주 장면">
+      <img src="imagine_images/f7c94cbf-0a99-4750-b14c-ba763afe56c6.jpg" alt="포트레이트">
+      <img src="imagine_images/9ceb971d-6943-433f-b841-334d9ca17971.jpg" alt="검풍 총검술">
+    </div>
+  </section>
+
+  <footer>
+    <p>🦇 Night-Bat Special Squadron · 266 추디엘 (Chudiel)</p>
+    <p style="margin-top:0.5rem; font-size:0.85rem;">구미호 74번째 · 누적 666꼬리 · 질주와 호흡의 악동 에이스</p>
+  </footer>
+</body>
+</html>
